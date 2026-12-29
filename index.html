@@ -27,7 +27,7 @@ h1,h2,p{margin-top:0}h1{font-size:clamp(38px,10vw,62px);line-height:1.02;text-al
       <h1 style="font-size:clamp(42px,11vw,66px);color:#f7eadb">US,<br>WRAPPED.</h1>
       <p class="script">103 DAYS.</p><p style="color:#e8c9c9">Countless little moments. One story called us.</p>
       <p style="color:#e8c9c9">Since 18 September 2026 ♡<br>For my Muthee</p>
-      <a class="open" href="#inside">Tap to open your little surprise ♥</a>
+      <button class="open" onclick="openScrapbook()">Tap to open your little surprise ♥</button>
     </div><div class="kicker">One unexpected yes. A hundred little reasons to smile.</div>
   </section>
   <div id="inside">
@@ -54,12 +54,24 @@ h1,h2,p{margin-top:0}h1{font-size:clamp(38px,10vw,62px);line-height:1.02;text-al
     </section>
     <section id="letter"><div class="kicker">A few words from me</div><h2 class="section-title">Dear Devuu…</h2><div class="panel letter">
       <p>My dear Muthee, ❤️</p><p>103 days aayi nammal... and what a little journey it has been!</p>
-      <p>18 September will always be special. That one YES made everything different. And October 2? First meet, first hug, first hand-hold... kore firsts alle! 🥹</p>
+      <p>18 September will always be special. That one YES made everything different. And October 2? First meet, first hug, first hand-hold... kore firsts alle!😁🥹</p>
       <p>I love how you understand me, even when I'm jealous or being unnecessarily dramatic. 😭</p><p>Match made in hell aanenkilum, wouldn't have it any other way.</p>
       <p>You've become my favourite notification and my favourite person.</p><p>Here's to us, Muthee. More memories in 2027. ❤️</p><p class="sign">Yours,<br>♡</p>
     </div></section>
     <footer>And this is only the beginning…<br><span style="font-size:25px">♡</span><br>See you in 2027.</footer>
   </div>
 </main>
+
+<script>
+function openScrapbook() {
+  document.getElementById('inside').scrollIntoView({
+    behavior: 'smooth'
+  });
+
+  document.getElementById('malangPlayer').src =
+    'https://www.youtube-nocookie.com/embed/KBIq11mNB0I?autoplay=1&playsinline=1&rel=0';
+}
+</script>
+
 </body>
 </html>
