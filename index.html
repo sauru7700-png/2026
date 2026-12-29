@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4b1026">
+<title>US, WRAPPED. · 2026</title>
+<style>
+:root{--wine:#4b1026;--wine2:#681b37;--rose:#c77b89;--cream:#f7eadb;--ink:#3c1725;--gold:#c6a46b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wine);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit}.wrap{width:min(100%,620px);margin:auto;padding:22px 18px 60px}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e1b8bc;text-align:center}
+h1,h2,p{margin-top:0}h1{font-size:clamp(38px,10vw,62px);line-height:1.02;text-align:center;margin:18px 0 12px;font-weight:normal}
+.script{font-style:italic;font-size:clamp(19px,5vw,25px);text-align:center;color:#e6bfc2}
+.panel{background:var(--cream);color:var(--ink);border-radius:22px;padding:22px;box-shadow:0 14px 35px #21071166}
+.cover{min-height:88vh;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.envelope{border:1px solid var(--gold);border-radius:16px;padding:34px 18px;text-align:center;background:linear-gradient(145deg,#64172f,#3c0d20);box-shadow:0 15px 35px #19050d66}
+.seal{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;background:var(--gold);color:#4b1026;font-size:24px}
+.open{display:block;margin:24px auto 0;border:0;border-radius:30px;padding:13px 24px;background:var(--cream);color:var(--wine);font-weight:bold;cursor:pointer}
+section{padding:52px 0 10px}.section-title{text-align:center;font-size:34px;font-weight:normal;margin-bottom:8px}.sub{text-align:center;color:#dfb6bd;font-style:italic;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.photo{margin:0;background:var(--cream);color:var(--ink);padding:8px 8px 14px;border-radius:5px;transform:rotate(var(--tilt,0deg));box-shadow:0 8px 22px #18040b66}.photo:nth-child(3n){--tilt:1.4deg}.photo:nth-child(2n){--tilt:-1deg}.photo img{display:block;width:100%;height:220px;object-fit:cover;border-radius:2px}.photo figcaption{font-size:14px;text-align:center;padding:10px 3px 0;font-style:italic}
+.memory-note{background:#f2e1d0;color:var(--ink);border-left:4px solid var(--gold);padding:18px 20px;border-radius:5px;font-style:italic;line-height:1.6}
+.song{border:1px solid #a85b70;border-radius:18px;padding:22px;text-align:center;background:#5a142c}.record{width:150px;height:150px;border-radius:50%;margin:8px auto 20px;background:repeating-radial-gradient(circle,#171116 0 3px,#29212a 4px 6px);display:grid;place-items:center}.record:after{content:"";width:42px;height:42px;border-radius:50%;background:var(--rose);border:5px solid #32101f}
+.letter{line-height:1.8;font-size:17px}.sign{font-style:italic;font-size:24px;text-align:right;margin:25px 0 0}
+footer{text-align:center;padding:55px 10px 15px;color:#e5bdc2;font-style:italic}
+.hidden{display:none!important}.nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}.nav a{color:var(--cream);text-decoration:none;border:1px solid #a75c70;border-radius:30px;padding:9px 13px;font:12px Arial,sans-serif}
+@media(max-width:390px){.photo img{height:175px}.wrap{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="cover" id="start">
+    <div class="kicker">18 September 2026 — presented with love</div>
+    <div class="envelope">
+      <div class="seal">♥</div>
+      <div class="kicker">To my favourite person</div>
+      <h1 style="font-size:clamp(42px,11vw,66px);color:#f7eadb">US,<br>WRAPPED.</h1>
+      <p class="script">103 DAYS.</p><p style="color:#e8c9c9">Countless little moments. One story called us.</p>
+      <p style="color:#e8c9c9">Since 18 September 2026 ♡<br>For my Muthee</p>
+      <button class="open" onclick="document.getElementById('inside').classList.remove('hidden');document.getElementById('inside').scrollIntoView({behavior:'smooth'})">Tap to open your little surprise ♥</button>
+    </div>
+    <div class="kicker">One unexpected yes. A hundred little reasons to smile.</div>
+  </section>
+
+  <div id="inside" class="hidden">
+    <nav class="nav"><a href="#photos">Our memories</a><a href="#song">Our song</a><a href="#film">Our video</a><a href="#letter">A letter</a></nav>
+    <section id="photos">
+      <div class="kicker">Little pieces of us</div>
+      <h2 class="section-title">Our memories</h2>
+      <p class="sub">Some moments deserve their own little place.</p>
+      <div class="grid">
+        <figure class="photo"><img src="photos/memory-01.jpg" alt="A memory"><figcaption>A moment worth keeping</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-02.jpg" alt="A memory"><figcaption>Those little details</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-03.jpg" alt="A memory"><figcaption>One of my favourites</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-04.jpg" alt="A memory"><figcaption>Just us being us</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-05.jpg" alt="A memory"><figcaption>A little moment, a big memory</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-06.jpg" alt="A memory"><figcaption>Keeping this one close</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-07.jpg" alt="A memory"><figcaption>Another page of our story</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-08.jpg" alt="A memory"><figcaption>Something to smile about</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-09.jpg" alt="A memory"><figcaption>One for the scrapbook</figcaption></figure>
+        <figure class="photo"><img src="photos/memory-10.jpg" alt="A memory"><figcaption>To remember this year by</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="song">
+      <div class="kicker">The soundtrack of us</div>
+      <h2 class="section-title">Our song of 2026</h2>
+      <p class="sub">The one that takes us back.</p>
+      <div class="song">
+        <div class="record"></div>
+        <h2 style="font-size:27px;font-weight:normal;margin-bottom:6px">Malang</h2>
+        <p style="color:#e7c0c5;margin:0">Our song of 2026</p>
+        <a href="https://youtu.be/KBIq11mNB0I?si=QEdjeJOQHnNgy5K9" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:20px;padding:12px 20px;border-radius:30px;background:#f7eadb;color:#4b1026;text-decoration:none;font: bold 13px Arial,sans-serif">Play our song ♫</a>
+      </div>
+    </section>
+
+    <section id="film">
+      <div class="kicker">A moment on repeat</div>
+      <h2 class="section-title">A little movie of us</h2>
+      <p class="sub">Some moments deserve more than a photograph.</p>
+      <div class="panel" style="padding:10px">
+        <video controls playsinline preload="metadata" style="display:block;width:100%;max-height:460px;background:#1b1015;border-radius:12px">
+          <source src="video/our-moment.mp4" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <p style="text-align:center;font-style:italic;margin:14px 4px 4px">A moment I wish I could replay… ♥</p>
+      </div>
+    </section>
+
+    <section id="letter">
+      <div class="kicker">A few words from me</div>
+      <h2 class="section-title">Dear Devuu…</h2>
+      <div class="panel letter">
+        <p>My dear Muthee, ❤️</p>
+        <p>103 days aayi nammal... and what a little journey it has been!</p>
+        <p>18 September will always be special. That one YES made everything different. And October 2? First meet, first hug, first hand-hold... kore firsts alle! 🥹</p>
+        <p>I love how you understand me, even when I'm jealous or being unnecessarily dramatic. 😭</p>
+        <p>Match made in hell aanenkilum, wouldn't have it any other way.</p>
+        <p>You've become my favourite notification and my favourite person.</p>
+        <p>Here's to us, Muthee. More memories in 2027. ❤️</p>
+        <p class="sign">Yours,<br>♡</p>
+      </div>
+    </section>
+    <footer>And this is only the beginning…<br><span style="font-size:25px">♡</span><br>See you in 2027.</footer>
+  </div>
+</main>
+</body>
+</html>
